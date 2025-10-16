@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snack Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    .snack {
+      display: inline-block;
+      width: 300px;
+      height: 480px;
+      border: 2px solid #ccc;
+      border-radius: 15px;
+      box-shadow: rgba(189,186,186,0.24) 0px 4px 4px;
+      margin: 10px;
+      text-align: center;
+      background-color: #f9f9f9;
+    }
+    img {
+      width: 280px;
+      height: 300px;
+      border-radius: 15px;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+    img:hover {
+      transform: scale(0.9);
+    }
+    input {
+      width: 60px;
+    }
+    button {
+      margin-top: 5px;
+      background-color: rgb(76, 172, 255);
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: rgb(55, 140, 255);
+    }
+  </style>
+</head>
+<body>
+  <h1>Snack Shop</h1>
+
+  <div id="shop">
+    <div class="snack">
+      <img src="kurkure.jpg">
+      <h4 id="stockA1">A1<br>Stock: 10 <br>Price: ₹20</h4>
+      Quantity: <input type="number" id="A1" min="0">
+      <button id="btnA1" onclick="buyItems('A1')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="kurkure1.jpg">
+      <h4 id="stockA2">A2<br>Stock: 10 <br>Price: ₹20</h4>
+      Quantity: <input type="number" id="A2" min="0">
+      <button id="btnA2" onclick="buyItems('A2')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="made angles.jpg">
+      <h4 id="stockA3">A3<br>Stock: 10 <br>Price: ₹20</h4>
+      Quantity: <input type="number" id="A3" min="0">
+      <button id="btnA3" onclick="buyItems('A3')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="bingo.jpg">
+      <h4 id="stockB1">B1<br>Stock: 10 <br>Price: ₹20</h4>
+      Quantity: <input type="number" id="B1" min="0">
+      <button id="btnB1" onclick="buyItems('B1')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="dairy milksilk.jpg">
+      <h4 id="stockB2">B2<br>Stock: 10 <br>Price: ₹150</h4>
+      Quantity: <input type="number" id="B2" min="0">
+      <button id="btnB2" onclick="buyItems('B2')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="choclate.jpg">
+      <h4 id="stockB3">B3<br>Stock: 10 <br>Price: ₹20</h4>
+      Quantity: <input type="number" id="B3" min="0">
+      <button id="btnB3" onclick="buyItems('B3')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="vanila.jpg">
+      <h4 id="stockC1">C1<br>Stock: 10 <br>Price: ₹20</h4>
+      Quantity: <input type="number" id="C1" min="0">
+      <button id="btnC1" onclick="buyItems('C1')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="sandwich.jpg">
+      <h4 id="stockC2">C2<br>Stock: 10 <br>Price: ₹15</h4>
+      Quantity: <input type="number" id="C2" min="0">
+      <button id="btnC2" onclick="buyItems('C2')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="lotte choco pi.jpg">
+      <h4 id="stockC3">C3<br>Stock: 10 <br>Price: ₹10</h4>
+      Quantity: <input type="number" id="C3" min="0">
+      <button id="btnC3" onclick="buyItems('C3')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="munch.jpg">
+      <h4 id="stockD1">D1<br>Stock: 10 <br>Price: ₹5</h4>
+      Quantity: <input type="number" id="D1" min="0">
+      <button id="btnD1" onclick="buyItems('D1')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="kitkat.jpg">
+      <h4 id="stockD2">D2<br>Stock: 10 <br>Price: ₹20</h4>
+      Quantity: <input type="number" id="D2" min="0">
+      <button id="btnD2" onclick="buyItems('D2')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="milkshake1.jpg">
+      <h4 id="stockD3">D3<br>Stock: 10 <br>Price: ₹40</h4>
+      Quantity: <input type="number" id="D3" min="0">
+      <button id="btnD3" onclick="buyItems('D3')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="milkshake2.jpg">
+      <h4 id="stockE1">E1<br>Stock: 10 <br>Price: ₹40</h4>
+      Quantity: <input type="number" id="E1" min="0">
+      <button id="btnE1" onclick="buyItems('E1')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="milkshake3.jpg">
+      <h4 id="stockE2">E2<br>Stock: 10 <br>Price: ₹40</h4>
+      Quantity: <input type="number" id="E2" min="0">
+      <button id="btnE2" onclick="buyItems('E2')">Add</button>
+    </div>
+
+    <div class="snack">
+      <img src="choclate.jpg">
+      <h4 id="stockE3">E3<br>Stock: 10 <br>Price: ₹40</h4>
+      Quantity: <input type="number" id="E3" min="0">
+      <button id="btnE3" onclick="buyItems('E3')">Add</button>
+    </div>
+  </div>
+  <div>Dicount:<input id="discount" type="number"><button onclick="tot()">Submit</button></div>
+
+  <h2 id="result"> Order Summary:<br></h2>
+  <h2 id="result1"> Total Price: ₹0</h2>
+  <h1>Payment:    <button onclick="cash()">Cash on delivary</button>           <button onclick="gpay()">Gpay</button></h1>
+  <script>
+  const prices = {
+    A1:20, A2:20, A3:20,
+    B1:20, B2:150, B3:20,
+    C1:20, C2:15, C3:10,
+    D1:5, D2:20, D3:40,
+    E1:40, E2:40, E3:40
+  };
+
+  const stock = {
+    A1:10, A2:10, A3:10,
+    B1:10, B2:10, B3:10,
+    C1:10, C2:10, C3:10,
+    D1:10, D2:10, D3:10,
+    E1:10, E2:10, E3:10
+  };
+
+  let total = 0;
+  let orderDetails = {}; 
+
+  function buyItems(item) {
+    const qtyInput = document.getElementById(item);
+    const qty = Number(qtyInput.value);
+
+    if (qty <= 0) {
+      alert("Please enter a valid quantity!");
+      return;
+    }
+
+    if (qty > stock[item]) {
+      alert(`Not enough stock! Only ${stock[item]} left.`);
+      return;
+    }
+
+    stock[item] -= qty;
+
+    const stockTag = document.getElementById("stock" + item);
+    if (stock[item] > 0) {
+      stockTag.innerHTML = `Stock: ${stock[item]} <br>Price: ₹${prices[item]}`;
+    } else {
+      stockTag.innerHTML = `Out of Stock <br>Price: ₹${prices[item]}`;
+      document.getElementById("btn" + item).disabled = true;
+      document.getElementById("btn" + item).style.backgroundColor = "gray";
+    }
+
+  
+    if (orderDetails[item]) {
+      orderDetails[item].qty += qty;
+      orderDetails[item].cost = orderDetails[item].qty * prices[item];
+    } else {
+      orderDetails[item] = { qty: qty, cost: qty * prices[item] };
+    }
+
+    total = Object.values(orderDetails).reduce((sum, val) => sum + val.cost, 0);
+
+    let summary = "Order Summary:<br>";
+    for (const key in orderDetails) {
+      summary += `${key} x ${orderDetails[key].qty} = ₹${orderDetails[key].cost}<br>`;
+    }
+
+    document.getElementById("result").innerHTML = summary;
+    document.getElementById("result1").innerHTML = "Total Price: ₹" + total;
+    qtyInput.value = "";
+  }
+
+  function tot() {
+    let discountCode = document.getElementById("discount").value.trim();
+    if (discountCode == "1122007") {
+      let discount = (total * 10) / 100;
+      total -= discount;
+      alert("10% Discount Applied!");
+    } else {
+      alert("Better luck next time!");
+    }
+
+    document.getElementById("result1").innerHTML = "Total Price: ₹" + total;
+  }
+
+  function cash() {
+    alert("Paid Successfully!");
+    return;
+  }
+
+  function gpay() {
+    let pin = prompt("Pin:");
+    if (pin == "12345") {
+      alert("Paid Successfully!");
+    } else {
+      alert("Invalid PIN!");
+    }
+  }
+</script>
+
+  
